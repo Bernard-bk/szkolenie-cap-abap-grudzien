@@ -1,0 +1,2 @@
+ID,tripNumber,status,employee,purpose,startDate,endDate,isAbroad,settlementCurrency,createdAt,createdBy,modifiedAt,modifiedBy
+29803098-bf18-4b10-87ee-a27f677d55f3,78,status-29803098,employee-29803098,purpose-29803098,2015-03-28,2005-01-07,true,098,2003-05-20T00:00:00.000Z,createdBy.hqs7u@example.net,2023-01-04T00:00:00.000Z,modifiedBy.hqs7u@example.org
