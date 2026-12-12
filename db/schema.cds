@@ -1,17 +1,48 @@
-using {cuid, managed} from '@sap/cds/common';
-using {Amount, Rate} from './types';
+using {
+    cuid,
+    managed,
+    sap.common.CodeList
+} from '@sap/cds/common';
+using {
+    Amount,
+    Rate,
+    Percent
+} from './types';
 
 namespace training.travel;
 
+entity TripStatuses : CodeList {
+    key code : String(1); //A/C/I
+    criticality: Integer; 
+}
+
+
+entity CostCenters : cuid {
+    code : String(10);
+    name : String(60);
+}
+
+entity TripCostAssignments : cuid, managed {
+    trip         : Association to Trips;
+    costCenter   : Association to CostCenters;
+    sharePercent : Percent;
+
+
+}
+
 entity Trips : cuid, managed {
     tripNumber         : Integer;
-    status             : String;
+    status             : Association to TripStatuses default 'D';
     employee           : Association to Employees;
     purpose            : String(200);
     startDate          : Date;
     endDate            : Date;
     isAbroad           : Boolean default false;
     settlementCurrency : String(3) default 'PLN';
+    expenses           : Composition of many Expenses
+                             on expenses.trip = $self;
+    costAssignments    : Composition of many TripCostAssignments
+                             on costAssignments.trip = $self;
 }
 
 entity Employees : cuid, managed {
@@ -19,7 +50,7 @@ entity Employees : cuid, managed {
     name           : String(80);
     email          : String(120);
     trips          : Association to many Trips
-    on trips.employee = $self;
+                         on trips.employee = $self;
 }
 
 entity Expenses : cuid, managed {
@@ -30,4 +61,5 @@ entity Expenses : cuid, managed {
     currency     : String(3);
     exchangeRate : Rate;
     amountLocal  : Amount;
+    trip         : Association to Trips;
 }
