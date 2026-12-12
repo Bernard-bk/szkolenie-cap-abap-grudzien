@@ -1,11 +1,6 @@
-ID,employeeNumber,name,email,createdAt,createdBy,modifiedAt,modifiedBy
-10871910-8cbd-42b0-bcf4-d4636682c4b7,r-10871910,name-10871910,email-10871910,2006-11-18T00:00:00.000Z,createdBy.6h0ti@example.net,2005-07-29T00:00:00.000Z,modifiedBy.6h0ti@example.net
-25063804-f01c-467f-bc1e-1226157f4cf3,r-25063804,name-25063804,email-25063804,2021-07-29T00:00:00.000Z,createdBy.ex7cs@example.org,2000-09-25T00:00:00.000Z,modifiedBy.ex7cs@example.com
-25063805-ef78-4731-be91-30dbd842942e,r-25063805,name-25063805,email-25063805,2007-11-08T00:00:00.000Z,createdBy.ex7ct@example.org,2006-11-24T00:00:00.000Z,modifiedBy.ex7ct@example.org
-25063806-9f5f-4df1-b4f7-830b68d4f83c,r-25063806,name-25063806,email-25063806,2022-06-11T00:00:00.000Z,createdBy.ex7cu@example.com,2006-03-16T00:00:00.000Z,modifiedBy.ex7cu@example.com
-25063807-4d13-4c69-9f05-4ebaf7c6d2ae,r-25063807,name-25063807,email-25063807,2003-01-26T00:00:00.000Z,createdBy.ex7cv@example.net,2001-08-28T00:00:00.000Z,modifiedBy.ex7cv@example.com
-25063808-a4b3-484e-92e0-cedb2c8cd4cf,r-25063808,name-25063808,email-25063808,2019-12-04T00:00:00.000Z,createdBy.ex7cw@example.org,2019-11-13T00:00:00.000Z,modifiedBy.ex7cw@example.org
-25063809-9495-4cce-b7c7-8753556f9b31,r-25063809,name-25063809,email-25063809,2006-10-18T00:00:00.000Z,createdBy.ex7cx@example.org,2002-11-19T00:00:00.000Z,modifiedBy.ex7cx@example.com
-25063810-5213-48e2-bd2f-fc22055ced1e,r-25063810,name-25063810,email-25063810,2010-08-12T00:00:00.000Z,createdBy.ex7cy@example.org,2004-07-20T00:00:00.000Z,modifiedBy.ex7cy@example.com
-25063811-cbbd-481a-bd4e-5e75b7b19d69,r-25063811,name-25063811,email-25063811,2000-06-11T00:00:00.000Z,createdBy.ex7cz@example.org,2002-12-06T00:00:00.000Z,modifiedBy.ex7cz@example.net
-25063812-9fe2-48f4-a640-e76c5fd7a74d,r-25063812,name-25063812,email-25063812,2016-11-07T00:00:00.000Z,createdBy.ex7d0@example.com,2015-03-17T00:00:00.000Z,modifiedBy.ex7d0@example.net
+ID,employeeNumber,name,email
+a1000000-0000-4000-8000-000000000001,E001,Anna Nowak,anna.nowak@example.com
+a1000000-0000-4000-8000-000000000002,E002,Piotr Kowalski,piotr.kowalski@example.com
+a1000000-0000-4000-8000-000000000003,E003,Maria Wiśniewska,maria.wisniewska@example.com
+a1000000-0000-4000-8000-000000000004,E004,Jan Zieliński,jan.zielinski@example.com
+a1000000-0000-4000-8000-000000000005,E005,Katarzyna Lewandowska,katarzyna.lewandowska@example.com
