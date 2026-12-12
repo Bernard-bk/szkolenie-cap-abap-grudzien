@@ -1,0 +1,26 @@
+### Odczyt
+GET http://localhost:4004/odata/v4/travel/Trips
+ 
+### Create Trip
+POST http://localhost:4004/odata/v4/travel/Trips
+Content-Type: application/json
+ 
+{
+  "ID": "b1000000-0000-4000-8000-000000000022",
+  "tripNumber": 10,
+  "employee_ID": "a1000000-0000-4000-8000-000000000005",
+  "purpose": "Szkolenie SAP CAP",
+  "startDate": "2026-12-08",
+  "endDate": "2026-12-09"
+}
+ 
+### Odczyt
+GET http://localhost:4004/odata/v4/travel/Trips/$count
+
+### Usunięcie rekordu
+DELETE http://localhost:4004/odata/v4/travel/Trips(b1000000-0000-4000-8000-000000000022)
+
+###Currencies
+#odczyt walut
+
+GET http://localhost:4004/odata/v4/travel/Currencies 
