@@ -44,6 +44,10 @@ entity Trips : cuid, managed {
                              on expenses.trip = $self;
     costAssignments    : Composition of many TripCostAssignments
                              on costAssignments.trip = $self;
+    receipt            : LargeBinary                             @Core.MediaType                  : receiptMediaType
+                                                                 @Core.ContentDisposition.Filename: receiptFileName;
+    receiptMediaType   : String(100)                             @Core.IsMediaType;
+    receiptFileName    : String(255);
 }
  
 entity Employees : cuid, managed {
@@ -55,12 +59,17 @@ entity Employees : cuid, managed {
 }
  
 entity Expenses : cuid, managed {
-    expenseDate  : Date                        @mandatory;
-    expenseType  : ExpenseType default 'Other' @assert.range;
-    description  : String(120);
-    amount       : Amount;
-    currency     : Currency;
-    exchangeRate : Rate;
-    amountLocal  : Amount;
-    trip         : Association to Trips;
+    expenseDate      : Date                        @mandatory;
+    expenseType      : ExpenseType default 'Other' @assert.range;
+    description      : String(120);
+    amount           : Amount;
+    currency         : Currency;
+    exchangeRate     : Rate;
+    amountLocal      : Amount;
+    trip             : Association to Trips;
+    attachment       : LargeBinary                 @Core.MediaType                  : receiptMediaType
+                                                   @Core.ContentDisposition.Filename: receiptFileName;
+    receiptMediaType : String(100)                 @Core.IsMediaType;
+    receiptFileName  : String(255);
 }
+ 
