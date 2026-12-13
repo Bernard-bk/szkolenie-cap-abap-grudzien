@@ -13,5 +13,3 @@ type ExpenseType : String(20) enum {
     Other;
     Cokolwiek;
 }
- 
- 
